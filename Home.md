@@ -1,1 +1,1 @@
-Welcome to the Quadrocopter wiki!
+Welcome to the Quadcopter wiki!
